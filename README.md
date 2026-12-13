@@ -1,9 +1,8 @@
 <p align="center">
- <img width="150px" src="./dp.png" align="center" alt="Manjul Gupta" border-radius="50%"/>
+ <img src="./git_bg.jpeg" align="center" alt="Manjul Gupta" border-radius="50%"/>
  <h2 align="center">Hi! I'm Manjul 👋</h2>
  <p align="center">SDE @ Flipkart | IIT Delhi Alumnus | Building towards social impact</p>
 </p>
-<p></p>
 
 - 💼 SDE at **Flipkart**, building server-driven UI at scale
 - 🎓 B.Tech from **IIT Delhi**
